@@ -2,6 +2,83 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.16.0](https://github.com/yamlresume/action/compare/v0.15.3...v0.16.0) (2026-08-29)
+
+
+### Features
+
+* bump yamlresume from v0.15.3 to v0.16.0 ([01b1810](https://github.com/yamlresume/action/commit/01b18101aac5439619e821dd8434f126cfc610f7))
+
+## [0.15.3](https://github.com/yamlresume/action/compare/v0.15.2...v0.15.3) (2026-08-29)
+
+
+### Features
+
+* bump yamlresume from v0.15.2 to v0.15.3 ([760f0f3](https://github.com/yamlresume/action/commit/760f0f3688b61c846a015c09ddccdb976b4ebb91))
+
+## [0.15.2](https://github.com/yamlresume/action/compare/v0.15.1...v0.15.2) (2026-08-29)
+
+
+### Features
+
+* bump yamlresume from v0.15.1 to v0.15.2 ([54d8ba3](https://github.com/yamlresume/action/commit/54d8ba3e30289bd57545d2b163c996cfbbb7a0ea))
+
+## [0.15.1](https://github.com/yamlresume/action/compare/v0.15.0...v0.15.1) (2026-08-29)
+
+
+### Features
+
+* bump yamlresume from v0.15.0 to v0.15.1 ([085caec](https://github.com/yamlresume/action/commit/085caecb6f98affa586ff00b43c036172a20b4e9))
+
+## [0.15.0](https://github.com/yamlresume/action/compare/v0.14.3...v0.15.0) (2026-08-21)
+
+
+### Features
+
+* bump yamlresume from v0.14.3 to v0.15.0 ([99e0795](https://github.com/yamlresume/action/commit/99e07954c4f3b24859631874b76f4e28925948cf))
+
+## [0.14.3](https://github.com/yamlresume/action/compare/v0.14.2...v0.14.3) (2026-08-18)
+
+
+### Features
+
+* bump yamlresume from v0.14.2 to v0.14.3 ([1104059](https://github.com/yamlresume/action/commit/11040591b77bf3bc5c2f862207462ea1e89820ac))
+
+## [0.14.2](https://github.com/yamlresume/action/compare/v0.14.1...v0.14.2) (2026-08-10)
+
+
+### Features
+
+* bump yamlresume from v0.14.1 to v0.14.2 ([9d836eb](https://github.com/yamlresume/action/commit/9d836ebc2964bae8a9a081526939a80883e0faa5))
+
+## [0.14.1](https://github.com/yamlresume/action/compare/v0.13.2...v0.14.1) (2026-08-09)
+
+
+### Features
+
+* bump yamlresume from v0.13.2 to v0.14.1 ([8323c5d](https://github.com/yamlresume/action/commit/8323c5d354faed4c1e777196bd8ebb35eb626a6a))
+
+## [0.13.2](https://github.com/yamlresume/action/compare/v0.13.1...v0.13.2) (2026-07-19)
+
+
+### Features
+
+* bump yamlresume from v0.13.1 to v0.13.2 ([b60366a](https://github.com/yamlresume/action/commit/b60366a7113bba6a0f8c9e012572f129f70eab76))
+
+## [0.13.1](https://github.com/yamlresume/action/compare/v0.13.0...v0.13.1) (2026-06-12)
+
+
+### Features
+
+* bump yamlresume from v0.13.0 to v0.13.1 ([d098297](https://github.com/yamlresume/action/commit/d0982970afb88e821b8ac2dd31351591583d54aa))
+
+## [0.13.0](https://github.com/yamlresume/action/compare/v0.2.3...v0.3.0) (2026-06-08)
+
+
+### Features
+
+* bump yamlresume from v0.12.3 to v0.13.0 ([65636a7](https://github.com/yamlresume/action/commit/65636a712d18ae3a5a81a5a41872992e60ce1720))
+
 ## [0.2.3](https://github.com/yamlresume/action/compare/v0.2.2...v0.2.3) (2026-04-23)
 
 
