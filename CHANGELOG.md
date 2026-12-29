@@ -2,6 +2,53 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.20.0](https://github.com/yamlresume/action/compare/v0.18.2...v0.20.0) (2026-12-05)
+
+
+### Features
+
+* bump yamlresume from v0.18.2 to v0.20.0 ([268b081](https://github.com/yamlresume/action/commit/268b081e6c3bc7296a93a61f5037707d739cda93))
+
+## [0.18.2](https://github.com/yamlresume/action/compare/v0.18.1...v0.18.2) (2026-12-05)
+
+
+### Features
+
+* bump yamlresume from v0.18.1 to v0.18.2 ([d2a674d](https://github.com/yamlresume/action/commit/d2a674d17204901358f31f9fc3dd54341ff56a5c))
+
+## [0.18.1](https://github.com/yamlresume/action/compare/v0.18.0...v0.18.1) (2026-11-17)
+
+
+### Features
+
+* bump yamlresume from v0.17.0 to v0.18.1 ([7f9f81e](https://github.com/yamlresume/action/commit/7f9f81e480b615413d37d3d9168973b972ffd1a7))
+
+## [0.18.0](https://github.com/yamlresume/action/compare/v0.17.0...v0.18.0) (2026-11-15)
+
+
+### Features
+
+* add Typst outputs and multi-engine PDF names ([6250a97](https://github.com/yamlresume/action/commit/6250a97207757ea57065ad5c0a31e7fbd2e112ef))
+
+## [0.17.0](https://github.com/yamlresume/action/compare/v0.16.1...v0.17.0) (2026-10-09)
+
+
+### Features
+
+* bump yamlresume from v0.16.1 to v0.17.0 ([3bb2c9e](https://github.com/yamlresume/action/commit/3bb2c9ecb130379760c639a97758565eb0ea0067))
+
+## [0.16.1](https://github.com/yamlresume/action/compare/v0.16.0...v0.16.1) (2026-09-28)
+
+
+### Features
+
+* bump yamlresume from v0.16.0 to v0.16.1 ([cbc5faa](https://github.com/yamlresume/action/commit/cbc5faa5c99b6caf17b10a93943d5f20fe0a0d64))
+
+
+### Bug Fixes
+
+* revise bump script to bump README version strings ([e6a97b1](https://github.com/yamlresume/action/commit/e6a97b18ed4b3408972505336e7256c25acc15e3))
+
 ## [0.16.0](https://github.com/yamlresume/action/compare/v0.15.3...v0.16.0) (2026-08-29)
 
 
